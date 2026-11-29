@@ -6,6 +6,6 @@ window.COIN = {
   ca: "",
   pumpfun: "",
   chart: "",
-  x: "",
+  x: "https://x.com/ugoto",
   telegram: ""
 };
