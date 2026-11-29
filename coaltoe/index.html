@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coal Toe ($COALTOE) — the lump in the toe of the stocking</title>
+  <meta name="description" content="Coal Toe ($COALTOE) is a December Solana meme about a lump of coal in a Christmas stocking. No utility, no roadmap, no promised value. Tokens can go to zero. Not financial advice.">
+  <meta property="og:title" content="Coal Toe ($COALTOE)">
+  <meta property="og:description" content="The lump of coal in the toe of the Christmas stocking. A December meme. Tokens can go to zero. Not financial advice.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://indrekfi-sudo.github.io/memecoin-sites/coaltoe/">
+  <meta property="og:image" content="https://indrekfi-sudo.github.io/memecoin-sites/coaltoe/img/logo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Coal Toe ($COALTOE)">
+  <meta name="twitter:description" content="The lump of coal in the toe of the Christmas stocking. A December meme. Tokens can go to zero. Not financial advice.">
+  <meta name="twitter:image" content="https://indrekfi-sudo.github.io/memecoin-sites/coaltoe/img/logo.jpg">
+  <link rel="icon" href="img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #141210;
+      --ink: #f3ece0;
+      --muted: #b3a898;
+      --card: #1c1a17;
+      --gold: #e8c36a;
+      --gold-deep: #c9a24a;
+      --green: #2f6b4f;
+      --red: #c43b32;
+      --line: #2a2723;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Nunito, system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(800px 480px at 100% 0%, #4a1c12 0%, transparent 55%),
+        radial-gradient(700px 400px at 0% 10%, #1c2a1c 0%, transparent 50%),
+        var(--bg);
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .stripe {
+      height: 10px;
+      background: repeating-linear-gradient(90deg, #c43b32 0 14px, #f3ece0 14px 18px, #2f6b4f 18px 32px, #f3ece0 32px 36px);
+    }
+    #snow {
+      pointer-events: none; position: fixed; inset: 0; z-index: 20; overflow: hidden;
+    }
+    .flake {
+      position: absolute; top: -10px; color: #fff; opacity: 0.7;
+      animation: fall linear infinite; font-size: 10px;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.7; }
+      100% { transform: translateY(110vh) rotate(240deg); opacity: 0.15; }
+    }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding: 16px 0;
+      position: relative; z-index: 2;
+    }
+    .wordmark {
+      font-family: Fraunces, Georgia, serif; font-weight: 800; font-size: 22px;
+      color: var(--gold); text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 22px; font-weight: 700; font-size: 14px; }
+    .nav-links a { color: var(--ink); text-decoration: none; opacity: 0.85; }
+    .nav-links a:hover { opacity: 1; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding-bottom: 80px; position: relative; z-index: 2; }
+    .hero { display: grid; grid-template-columns: 260px 1fr; gap: 36px; align-items: center; padding: 18px 0 28px; }
+    .logo-frame {
+      background: #10261d; border-radius: 28px; padding: 8px;
+      border: 2px solid var(--gold-deep);
+      display: grid; place-items: center;
+    }
+    .logo-frame img { width: 100%; height: auto; border-radius: 20px; display: block; }
+    .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    h1 { font-family: Fraunces, Georgia, serif; font-size: clamp(52px, 7vw, 86px); line-height: 0.9; letter-spacing: -0.04em; font-weight: 800; }
+    .pill {
+      display: inline-block; margin: 12px 0 10px; padding: 5px 12px; border-radius: 999px;
+      background: var(--red); color: #fff; font-weight: 800; font-size: 13px;
+    }
+    .tagline { font-size: 22px; font-weight: 800; margin-bottom: 18px; max-width: 18ch; }
+    .ca-box {
+      background: #181614; border: 1px solid var(--line); border-radius: 18px;
+      padding: 14px 16px 14px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .ca-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+    .ca-value { font-weight: 700; font-size: 14px; word-break: break-all; color: #d8d0c4; }
+    #copy-btn {
+      border: 0; background: var(--gold); color: #1a1408; font: inherit; font-weight: 800;
+      padding: 8px 14px; border-radius: 999px; cursor: pointer;
+    }
+    #copy-btn:hover { background: var(--gold-deep); }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 48px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; color: var(--ink); font-weight: 800;
+      border-radius: 999px; padding: 12px 18px; background: #1a1815;
+      border: 1px solid #2c2925; font-size: 15px;
+    }
+    .btn-primary { background: var(--gold); color: #1a1408; border-color: transparent; }
+    .btn.is-soon { opacity: 0.85; cursor: default; }
+    .soon {
+      font-size: 9px; font-weight: 800; letter-spacing: 0.08em;
+      background: #3a342c; color: #fff; border-radius: 999px; padding: 2px 6px;
+    }
+    .btn-primary .soon { background: #6a4e14; color: #fff; }
+    h2 { font-family: Fraunces, Georgia, serif; font-size: clamp(32px, 5vw, 44px); letter-spacing: -0.03em; font-weight: 800; margin: 8px 0 8px; }
+    .lede { color: var(--muted); font-weight: 700; margin-bottom: 18px; }
+    .steps, .tok { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .step, .tok-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px;
+    }
+    .num {
+      width: 28px; height: 28px; border-radius: 50%; background: var(--green); color: #fff;
+      display: inline-grid; place-items: center; font-weight: 800; font-size: 14px; margin-right: 8px;
+    }
+    .step h3, .tok-card h3 { display: inline; font-size: 16px; font-weight: 800; }
+    .step p, .tok-card p { margin-top: 6px; color: var(--muted); font-weight: 600; font-size: 14px; }
+    .step a { color: var(--gold); font-weight: 800; }
+    .fine { margin: 14px 0 48px; color: var(--muted); font-weight: 600; font-size: 14px; }
+    .meme-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 14px; overflow: hidden;
+    }
+    .meme-card img { width: 100%; height: auto; display: block; border-radius: 18px; }
+    .caption { margin-top: 10px; padding: 0 8px 6px; font-weight: 700; color: var(--muted); }
+    .warn {
+      margin: 28px 0 18px; padding: 14px 18px; border: 1.5px solid #7a2a24;
+      border-radius: 999px; text-align: center; font-weight: 800; font-size: 14px; color: #f0c0b8;
+    }
+    footer { color: var(--muted); font-weight: 600; font-size: 14px; }
+    footer a { color: var(--gold); font-weight: 800; text-decoration: none; }
+    @media (max-width: 800px) {
+      .hero, .steps, .tok { grid-template-columns: 1fr; }
+      .logo-frame { max-width: 240px; }
+      .nav-links { gap: 12px; font-size: 13px; }
+      .warn { border-radius: 18px; }
+    }
+    @media (max-width: 560px) {
+      .nav { width: min(100% - 24px, 1080px); }
+      .wrap { width: min(100% - 24px, 1080px); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+  <div id="snow" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="wordmark" href="./">Coal Toe</a>
+    <nav class="nav-links">
+      <a href="#how">How to buy</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#memes">Memes</a>
+      <a href="../">Both</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="logo-frame">
+        <img src="img/logo.jpg" alt="Coal Toe logo: a lump of coal sitting in a red Christmas stocking" width="512" height="512">
+      </div>
+      <div>
+        <p class="eyebrow">A December meme</p>
+        <h1>Coal Toe</h1>
+        <span class="pill">$COALTOE</span>
+        <p class="tagline">The lump of coal in the toe of the Christmas stocking.</p>
+        <div class="ca-box">
+          <div>
+            <div class="ca-label">Contract address</div>
+            <div class="ca-value" id="ca-value">CA: coming soon</div>
+          </div>
+          <button type="button" id="copy-btn">Copy</button>
+        </div>
+      </div>
+    </section>
+    <div class="actions">
+      <a class="btn btn-primary is-soon" id="btn-buy">Buy on pump.fun <span class="soon">SOON</span></a>
+      <a class="btn is-soon" id="btn-chart">Chart <span class="sub" style="font-weight:700;font-size:11px;opacity:.7">DexScreener</span> <span class="soon">SOON</span></a>
+      <a class="btn is-soon" id="btn-x">X <span class="soon">SOON</span></a>
+      <a class="btn is-soon" id="btn-tg">Telegram <span class="soon">SOON</span></a>
+    </div>
+
+    <section id="how">
+      <h2>How to buy</h2>
+      <p class="lede">Four steps. Stockings optional.</p>
+      <div class="steps">
+        <div class="step">
+          <h3><span class="num">1</span> Get Phantom or Solflare</h3>
+          <p>Install <a href="https://phantom.com/" target="_blank" rel="noopener noreferrer">Phantom</a> or <a href="https://solflare.com/" target="_blank" rel="noopener noreferrer">Solflare</a> on your phone or browser.</p>
+        </div>
+        <div class="step">
+          <h3><span class="num">2</span> Get SOL</h3>
+          <p>Add a little SOL to that wallet. You need it for the swap and the network fee.</p>
+        </div>
+        <div class="step">
+          <h3><span class="num">3</span> Open the pump.fun link</h3>
+          <p>Tap Buy on pump.fun at the top of this page.</p>
+        </div>
+        <div class="step">
+          <h3><span class="num">4</span> Paste the CA and swap</h3>
+          <p>Copy the contract address from this page, paste it into pump.fun, and swap SOL for the token.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tokenomics">
+      <h2>Tokenomics</h2>
+      <p class="lede">What is in the stocking, and what is not.</p>
+      <div class="tok">
+        <div class="tok-card">
+          <h3>1B supply</h3>
+          <p>1,000,000,000 tokens.</p>
+        </div>
+        <div class="tok-card">
+          <h3>Fair launch</h3>
+          <p>On pump.fun.</p>
+        </div>
+        <div class="tok-card">
+          <h3>No team allocation</h3>
+          <p>No lump held back.</p>
+        </div>
+        <div class="tok-card">
+          <h3>No presale</h3>
+          <p>No early peek.</p>
+        </div>
+      </div>
+      <p class="fine">Nothing on this page is a promise about price.</p>
+    </section>
+
+    <section id="memes">
+      <h2>Memes</h2>
+      <p class="lede">Caught in the toe.</p>
+      <figure class="meme-card">
+        <img src="img/meme1.jpg" alt="Meme: a row of Christmas stockings on a mantel, the last one sagging under Coal Toe, captioned you got coal toe" width="1280" height="720">
+        <figcaption class="caption">You got coal toe.</figcaption>
+      </figure>
+    </section>
+
+    <p class="warn">Only trust the CA posted here and on our X. If someone messages you a different address, it is not this coin.</p>
+    <footer>
+      <p>Just a meme. No utility, no roadmap, no promised value. Tokens can go to zero. Not financial advice.</p>
+      <p><a href="../pawloaf/">Pawloaf</a> &amp; <a href="./">Coal Toe</a></p>
+    </footer>
+  </main>
+  <script src="config.js"></script>
+  <script>
+    (function(){
+      const box = document.getElementById("snow");
+      const n = 36;
+      for (let i = 0; i < n; i++) {
+        const s = document.createElement("span");
+        s.className = "flake";
+        s.textContent = "•";
+        s.style.left = Math.random() * 100 + "%";
+        s.style.fontSize = (6 + Math.random() * 10) + "px";
+        s.style.animationDuration = (7 + Math.random() * 10) + "s";
+        s.style.animationDelay = (-Math.random() * 12) + "s";
+        s.style.opacity = String(0.35 + Math.random() * 0.5);
+        box.appendChild(s);
+      }
+    })();
+  </script>
+  <script>
+function ready() {
+  const C = window.COIN || {};
+  const caText = (C.ca || "").trim();
+  const caEl = document.getElementById("ca-value");
+  if (caEl) caEl.textContent = caText ? caText : "CA: coming soon";
+
+  document.getElementById("copy-btn")?.addEventListener("click", async () => {
+    const btn = document.getElementById("copy-btn");
+    if (!caText) {
+      btn.textContent = "Soon";
+      setTimeout(() => { btn.textContent = "Copy"; }, 1400);
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(caText);
+      btn.textContent = "Copied";
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = caText;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      btn.textContent = "Copied";
+    }
+    setTimeout(() => { btn.textContent = "Copy"; }, 1600);
+  });
+
+  const links = [
+    ["btn-buy", C.pumpfun, true],
+    ["btn-chart", C.chart, true],
+    ["btn-x", C.x, true],
+    ["btn-tg", C.telegram, true],
+  ];
+  for (const [id, href] of links) {
+    const a = document.getElementById(id);
+    if (!a) continue;
+    if (href && href.trim()) {
+      a.href = href.trim();
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.classList.remove("is-soon");
+      a.removeAttribute("aria-disabled");
+      const badge = a.querySelector(".soon");
+      if (badge) badge.remove();
+    } else {
+      a.removeAttribute("href");
+      a.setAttribute("aria-disabled", "true");
+      a.classList.add("is-soon");
+      a.addEventListener("click", (ev) => ev.preventDefault());
+    }
+  }
+}
+document.addEventListener("DOMContentLoaded", ready);
+</script>
+</body>
+</html>
