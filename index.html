@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pawloaf &amp; Coal Toe — two Solana memes</title>
+  <meta name="description" content="Pawloaf ($PLOAF) and Coal Toe ($COALTOE). Just memes. No utility, no roadmap, no promised value. Tokens can go to zero. Not financial advice.">
+  <meta property="og:title" content="Pawloaf &amp; Coal Toe — two Solana memes">
+  <meta property="og:description" content="Pick a loaf. Or a lump. Just memes. Tokens can go to zero. Not financial advice.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://indrekfi-sudo.github.io/memecoin-sites/">
+  <meta property="og:image" content="https://indrekfi-sudo.github.io/memecoin-sites/pawloaf/img/logo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pawloaf &amp; Coal Toe — two Solana memes">
+  <meta name="twitter:description" content="Pick a loaf. Or a lump. Just memes. Tokens can go to zero. Not financial advice.">
+  <meta name="twitter:image" content="https://indrekfi-sudo.github.io/memecoin-sites/pawloaf/img/logo.jpg">
+  <link rel="icon" href="pawloaf/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --cream: #f4eee4; --gold: #c9a15b; --ink: #f4eee4; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { min-height: 100%; }
+    body {
+      font-family: Nunito, system-ui, sans-serif;
+      color: var(--cream);
+      background:
+        radial-gradient(1200px 700px at 15% -10%, #3a2a12 0%, transparent 55%),
+        radial-gradient(900px 600px at 100% 0%, #4a1c10 0%, transparent 50%),
+        #161412;
+      line-height: 1.5;
+    }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0 80px; }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 800;
+      font-size: clamp(48px, 8vw, 92px);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      max-width: 12ch;
+      margin-bottom: 48px;
+    }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    a.card {
+      display: grid;
+      grid-template-columns: 168px 1fr;
+      gap: 22px;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      border-radius: 28px;
+      padding: 22px;
+      min-height: 220px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    a.card:hover { transform: translateY(-3px); }
+    a.card:focus-visible { outline: 2px solid #e8c36a; outline-offset: 3px; }
+    .card.paw { background: #f6e6c8; color: #2a1a0e; }
+    .card.coal { background: #14362c; color: #f4eee4; box-shadow: inset 0 0 0 1px #2f5a48; }
+    .card img {
+      width: 168px; height: 168px; object-fit: cover; border-radius: 22px;
+      background: #fff;
+    }
+    .card.coal img { background: #0e241e; }
+    .card h2 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .ticker { font-weight: 800; color: #c45a16; letter-spacing: 0.02em; margin-bottom: 8px; }
+    .card.coal .ticker { color: #e8c36a; }
+    .card p { font-weight: 600; font-size: 16px; max-width: 22ch; }
+    .disclaimer {
+      margin-top: 56px;
+      text-align: center;
+      color: #cbbda6;
+      font-size: 15px;
+      font-weight: 600;
+      max-width: 52em;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    @media (max-width: 820px) {
+      .wrap { width: min(100% - 32px, 1080px); padding: 48px 0 64px; }
+      .cards { grid-template-columns: 1fr; }
+      a.card { grid-template-columns: 120px 1fr; min-height: 0; }
+      .card img { width: 120px; height: 120px; border-radius: 18px; }
+    }
+    @media (max-width: 480px) {
+      a.card { grid-template-columns: 1fr; justify-items: start; }
+      .card img { width: 140px; height: 140px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">Two Solana memes</p>
+    <h1>Pick a loaf. Or a lump.</h1>
+    <div class="cards">
+      <a class="card paw" href="pawloaf/">
+        <img src="pawloaf/img/logo.jpg" alt="Pawloaf, a loaf-shaped orange tabby cat" width="168" height="168">
+        <div>
+          <h2>Pawloaf</h2>
+          <div class="ticker">$PLOAF</div>
+          <p>A cat that sat down and became bread.</p>
+        </div>
+      </a>
+      <a class="card coal" href="coaltoe/">
+        <img src="coaltoe/img/logo.jpg" alt="Coal Toe, a lump of coal in a Christmas stocking" width="168" height="168">
+        <div>
+          <h2>Coal Toe</h2>
+          <div class="ticker">$COALTOE</div>
+          <p>The lump of coal in the toe of the Christmas stocking.</p>
+        </div>
+      </a>
+    </div>
+    <p class="disclaimer">Just a meme. No utility, no roadmap, no promised value. Tokens can go to zero. Not financial advice.</p>
+  </main>
+</body>
+</html>
