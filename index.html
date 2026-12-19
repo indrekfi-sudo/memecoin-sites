@@ -102,6 +102,8 @@
     }
     @media (max-width: 960px) {
       .wrap { width: min(100% - 32px, 1120px); padding: 48px 0 64px; }
+      h1 { max-width: none; }
+      h1 br { display: none; }
       .cards { grid-template-columns: 1fr; }
       a.card { grid-template-columns: 140px 1fr; align-items: center; gap: 20px; }
       .card img { width: 140px; height: 140px; border-radius: 18px; }
@@ -115,7 +117,7 @@
 <body>
   <main class="wrap">
     <p class="eyebrow">Three Solana memes</p>
-    <h1>Pick a loaf. A lump.<br>Or a box.</h1>
+    <h1>Pick a loaf. A lump. <br>Or a box.</h1>
     <div class="cards">
       <a class="card paw" href="pawloaf/">
         <img src="pawloaf/img/logo.jpg" alt="Pawloaf, a loaf-shaped orange tabby cat" width="168" height="168">
