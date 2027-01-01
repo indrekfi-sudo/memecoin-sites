@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brokers ($BROKERS) — we broke, sir</title>
+  <meta name="description" content="Portfolio down 92%. Still wearing the crown. Brokers: we broke, sir. One coin left and zero regrets. Just a meme, no utility, no roadmap. Tokens can go to zero. Not financial advice.">
+  <meta property="og:title" content="Brokers ($BROKERS)">
+  <meta property="og:description" content="Portfolio down 92%. Still wearing the crown. Brokers: we broke, sir. One coin left and zero regrets. Just a meme, no utility, no roadmap.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://indrekfi-sudo.github.io/memecoin-sites/brokers/">
+  <meta property="og:image" content="https://indrekfi-sudo.github.io/memecoin-sites/brokers/img/logo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Brokers ($BROKERS)">
+  <meta name="twitter:description" content="Portfolio down 92%. Still wearing the crown. Brokers: we broke, sir. One coin left and zero regrets. Just a meme, no utility, no roadmap.">
+  <meta name="twitter:image" content="https://indrekfi-sudo.github.io/memecoin-sites/brokers/img/logo.jpg">
+  <link rel="icon" href="img/logo.jpg">
+  <link rel="apple-touch-icon" href="img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070707;
+      --ink: #f4efe4;
+      --muted: #b7b0a4;
+      --card: #121212;
+      --gold: #f5c518;
+      --gold-deep: #d4a80f;
+      --red: #e23b32;
+      --line: #2a2a2a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Nunito, system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 520px at 100% -8%, #3a1010 0%, transparent 55%),
+        radial-gradient(700px 420px at 0% 8%, #2a2208 0%, transparent 50%),
+        var(--bg);
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .stripe {
+      height: 10px;
+      background: repeating-linear-gradient(90deg, #e23b32 0 14px, #f5c518 14px 28px);
+    }
+    .candles {
+      pointer-events: none;
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 220px;
+      opacity: 0.18;
+      background:
+        linear-gradient(#e23b32, #e23b32) 8% 18% / 8px 42px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 14% 28% / 8px 58px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 21% 22% / 8px 36px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 29% 36% / 8px 70px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 38% 30% / 8px 48px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 62% 40% / 8px 64px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 71% 48% / 8px 52px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 80% 44% / 8px 78px no-repeat,
+        linear-gradient(#e23b32, #e23b32) 89% 56% / 8px 60px no-repeat;
+    }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding: 16px 0;
+      position: relative; z-index: 2;
+    }
+    .wordmark {
+      font-family: Anton, Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      font-weight: 400; font-size: 28px; letter-spacing: 0.04em;
+      color: var(--gold); text-decoration: none; text-transform: uppercase;
+    }
+    .nav-links { display: flex; gap: 22px; font-weight: 700; font-size: 14px; }
+    .nav-links a { color: var(--ink); text-decoration: none; opacity: 0.85; }
+    .nav-links a:hover { opacity: 1; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding-bottom: 80px; position: relative; z-index: 2; }
+    .hero { display: grid; grid-template-columns: 280px 1fr; gap: 36px; align-items: center; padding: 18px 0 28px; }
+    .logo-frame {
+      background: #000; border-radius: 28px; padding: 8px;
+      border: 2px solid var(--gold-deep);
+      display: grid; place-items: center;
+    }
+    .logo-frame img { width: 100%; height: auto; border-radius: 20px; display: block; }
+    .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    h1 {
+      font-family: Anton, Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      font-size: clamp(64px, 10vw, 108px); line-height: 0.86; letter-spacing: 0.02em;
+      font-weight: 400; color: var(--gold); text-transform: uppercase;
+    }
+    .pill {
+      display: inline-block; margin: 12px 0 10px; padding: 5px 12px; border-radius: 999px;
+      background: var(--red); color: #fff; font-weight: 800; font-size: 13px;
+    }
+    .tagline { font-size: 20px; font-weight: 800; margin-bottom: 18px; max-width: 28ch; }
+    .ca-box {
+      background: #101010; border: 1px solid var(--line); border-radius: 18px;
+      padding: 14px 16px 14px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .ca-label { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+    .ca-value { font-weight: 700; font-size: 14px; word-break: break-all; color: #e8e0d2; }
+    #copy-btn {
+      border: 0; background: var(--gold); color: #1a1404; font: inherit; font-weight: 800;
+      padding: 8px 14px; border-radius: 999px; cursor: pointer;
+    }
+    #copy-btn:hover:not(:disabled) { background: var(--gold-deep); }
+    #copy-btn:disabled { opacity: 0.4; cursor: not-allowed; background: #6a5a18; color: #d8c98a; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 48px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; color: var(--ink); font-weight: 800;
+      border-radius: 999px; padding: 12px 18px; background: #161616;
+      border: 1px solid var(--line); font-size: 15px;
+    }
+    .btn-primary { background: var(--gold); color: #1a1404; border-color: transparent; }
+    .btn.is-soon { opacity: 0.9; cursor: default; }
+    .btn[hidden] { display: none !important; }
+    h2 {
+      font-family: Anton, Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      font-size: clamp(36px, 6vw, 52px); letter-spacing: 0.03em; font-weight: 400;
+      color: var(--gold); text-transform: uppercase; margin: 8px 0 8px;
+    }
+    .lede { color: var(--muted); font-weight: 700; margin-bottom: 18px; }
+    .lore {
+      display: grid; gap: 10px; margin: 0 0 48px;
+    }
+    .lore p {
+      background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--red);
+      border-radius: 16px; padding: 14px 18px; font-weight: 800; font-size: 18px;
+    }
+    .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .step, .tok-line {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px;
+    }
+    .num {
+      width: 28px; height: 28px; border-radius: 50%; background: var(--red); color: #fff;
+      display: inline-grid; place-items: center; font-weight: 800; font-size: 14px; margin-right: 8px;
+    }
+    .step h3 { display: inline; font-size: 16px; font-weight: 800; }
+    .step p { margin-top: 6px; color: var(--muted); font-weight: 600; font-size: 14px; }
+    .step a { color: var(--gold); font-weight: 800; }
+    .tok-line { margin-bottom: 12px; font-weight: 700; }
+    .fine { margin: 14px 0 48px; color: var(--muted); font-weight: 600; font-size: 14px; }
+    .warn {
+      margin: 28px 0 18px; padding: 14px 18px; border: 1.5px solid #8a2c2c;
+      border-radius: 999px; text-align: center; font-weight: 800; font-size: 14px; color: #f6c0bc;
+    }
+    footer { color: var(--muted); font-weight: 600; font-size: 14px; display: grid; gap: 6px; }
+    footer a { color: var(--gold); font-weight: 800; text-decoration: none; }
+    @media (max-width: 800px) {
+      .hero, .steps { grid-template-columns: 1fr; }
+      .logo-frame { max-width: 260px; }
+      .nav-links { gap: 12px; font-size: 13px; }
+      .warn { border-radius: 18px; }
+      .tagline { max-width: none; }
+    }
+    @media (max-width: 560px) {
+      .nav { width: min(100% - 24px, 1080px); }
+      .wrap { width: min(100% - 24px, 1080px); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+  <div class="candles" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="wordmark" href="./">Brokers</a>
+    <nav class="nav-links">
+      <a href="#lore">Lore</a>
+      <a href="#how">How to buy</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="../">Hub</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="logo-frame">
+        <img src="img/logo.jpg" alt="Brokers logo: a smirking dog in a paper crown holding one gold coin while red candles fall" width="512" height="512">
+      </div>
+      <div>
+        <p class="eyebrow">BNB Chain meme · four.meme</p>
+        <h1>Brokers</h1>
+        <span class="pill">$BROKERS</span>
+        <p class="tagline">Portfolio down 92%. Still wearing the crown. Brokers: we broke, sir. One coin left and zero regrets. Just a meme, no utility, no roadmap.</p>
+        <div class="ca-box">
+          <div>
+            <div class="ca-label">Contract address</div>
+            <div class="ca-value" id="ca-value">CA: coming soon</div>
+          </div>
+          <button type="button" id="copy-btn" disabled>Copy</button>
+        </div>
+      </div>
+    </section>
+    <div class="actions">
+      <a class="btn btn-primary is-soon" id="btn-buy" aria-disabled="true">Launching soon on four.meme</a>
+      <a class="btn" id="btn-x">X</a>
+      <a class="btn" id="btn-tg" hidden>Telegram</a>
+    </div>
+
+    <section id="lore">
+      <h2>Lore</h2>
+      <p class="lede">Stock brokers who went broke and kept the crown.</p>
+      <div class="lore">
+        <p>The book is down 92%. The paper crown stayed on.</p>
+        <p>We broke, sir. One coin left. Zero regrets.</p>
+        <p>The chart is bleeding red. The smirk did not get the memo.</p>
+        <p>Dignity is the last position still open.</p>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>How to buy</h2>
+      <p class="lede">Four steps on four.meme, paid in BNB.</p>
+      <div class="steps">
+        <div class="step">
+          <h3><span class="num">1</span> Get a BNB Chain wallet</h3>
+          <p>Install MetaMask, Trust Wallet, or Binance Wallet and switch the network to BNB Chain (BSC).</p>
+        </div>
+        <div class="step">
+          <h3><span class="num">2</span> Get BNB</h3>
+          <p>Add a little BNB to that wallet. You need it for the buy and the network fee.</p>
+        </div>
+        <div class="step">
+          <h3><span class="num">3</span> Open four.meme</h3>
+          <p>Go to <a href="https://four.meme/" target="_blank" rel="noopener noreferrer">four.meme</a> and connect the same wallet.</p>
+        </div>
+        <div class="step">
+          <h3><span class="num">4</span> Paste the CA and buy with BNB</h3>
+          <p>Copy the contract address from this page, open the token on four.meme, and buy with BNB.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tokenomics">
+      <h2>Tokenomics</h2>
+      <p class="lede">Fair launch. No extra story.</p>
+      <p class="tok-line">Fair launch on the four.meme bonding curve. No team allocation.</p>
+      <p class="fine">Nothing on this page is a promise about price.</p>
+    </section>
+
+    <p class="warn">Only trust the CA posted here and on our X. If someone messages you a different address, it is not this coin.</p>
+    <footer>
+      <p>Just a meme. Tokens can go to zero. Not financial advice.</p>
+      <p><a href="../">Hub</a> · <a href="../pawloaf/">Pawloaf</a> · <a href="../coaltoe/">Coal Toe</a> · <a href="../aislecat/">Aisle Cat</a></p>
+    </footer>
+  </main>
+  <script src="config.js"></script>
+  <script>
+function ready() {
+  const C = window.COIN || {};
+  const caText = (C.ca || "").trim();
+  const caEl = document.getElementById("ca-value");
+  const copyBtn = document.getElementById("copy-btn");
+  if (caEl) caEl.textContent = caText ? caText : "CA: coming soon";
+
+  if (copyBtn) {
+    copyBtn.disabled = !caText;
+    copyBtn.addEventListener("click", async () => {
+      if (!caText) return;
+      try {
+        await navigator.clipboard.writeText(caText);
+        copyBtn.textContent = "Copied";
+      } catch (e) {
+        const ta = document.createElement("textarea");
+        ta.value = caText;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        copyBtn.textContent = "Copied";
+      }
+      setTimeout(() => { copyBtn.textContent = "Copy"; }, 1600);
+    });
+  }
+
+  const buy = document.getElementById("btn-buy");
+  if (buy) {
+    if (caText) {
+      buy.href = "https://four.meme/token/" + encodeURIComponent(caText);
+      buy.target = "_blank";
+      buy.rel = "noopener noreferrer";
+      buy.classList.remove("is-soon");
+      buy.removeAttribute("aria-disabled");
+      buy.textContent = "Buy on four.meme";
+    } else {
+      buy.removeAttribute("href");
+      buy.setAttribute("aria-disabled", "true");
+      buy.classList.add("is-soon");
+      buy.textContent = "Launching soon on four.meme";
+      buy.addEventListener("click", (ev) => ev.preventDefault());
+    }
+  }
+
+  const xBtn = document.getElementById("btn-x");
+  const xHref = (C.x || "").trim();
+  if (xBtn) {
+    if (xHref) {
+      xBtn.href = xHref;
+      xBtn.target = "_blank";
+      xBtn.rel = "noopener noreferrer";
+      xBtn.hidden = false;
+    } else {
+      xBtn.hidden = true;
+    }
+  }
+
+  const tgBtn = document.getElementById("btn-tg");
+  const tgHref = (C.telegram || "").trim();
+  if (tgBtn) {
+    if (tgHref) {
+      tgBtn.href = tgHref;
+      tgBtn.target = "_blank";
+      tgBtn.rel = "noopener noreferrer";
+      tgBtn.hidden = false;
+    } else {
+      tgBtn.hidden = true;
+    }
+  }
+}
+document.addEventListener("DOMContentLoaded", ready);
+  </script>
+</body>
+</html>

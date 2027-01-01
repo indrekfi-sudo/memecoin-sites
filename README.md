@@ -1,6 +1,6 @@
 # memecoin-sites
 
-Public homepages for Pawloaf ($PLOAF), Coal Toe ($COALTOE), and Aisle Cat ($AISLECAT).
+Public homepages for Pawloaf ($PLOAF), Coal Toe ($COALTOE), Aisle Cat ($AISLECAT), and Brokers ($BROKERS).
 
 Live:
 
@@ -8,5 +8,6 @@ Live:
 - Pawloaf: https://indrekfi-sudo.github.io/memecoin-sites/pawloaf/
 - Coal Toe: https://indrekfi-sudo.github.io/memecoin-sites/coaltoe/
 - Aisle Cat: https://indrekfi-sudo.github.io/memecoin-sites/aislecat/
+- Brokers: https://indrekfi-sudo.github.io/memecoin-sites/brokers/
 
-After launch, edit `pawloaf/config.js`, `coaltoe/config.js`, and `aislecat/config.js` with the contract address, pump.fun link, chart, X, and Telegram. Commit to `main` and Pages will update.
+After launch, edit `pawloaf/config.js`, `coaltoe/config.js`, `aislecat/config.js`, and `brokers/config.js`. For Brokers, set the `ca` field; the buy button then points at four.meme. Commit to `main` and Pages will update.
